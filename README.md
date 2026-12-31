@@ -1,4 +1,4 @@
-# Kegel Progressivo para iPhone
+# Ritmo Progressivo para iPhone
 
 Versão PWA com quatro separadores: Início, Treinar, Progresso e Definições.
 
@@ -15,8 +15,11 @@ O histórico fica no armazenamento local da aplicação e pode perder-se ao limp
 - Visual premium com cartões, gradientes, modo escuro e navegação inferior.
 - Mantém a chave de armazenamento da versão anterior (`kegel-nav-v2`) para preservar o histórico na mesma origem e instalação. Faz cópia JSON antes de atualizar.
 
-## Kegel Progressivo 3.0
-- Seis modos de treino: Inicial, Resistência, Rapidez, Pós-micção, Relaxamento e Funcional. Não são seis treinos obrigatórios por dia.
+## Ritmo Progressivo 3.0
+- Seis modos de treino: Inicial, Resistência, Rapidez, Após ação, Relaxamento e Funcional. Não são seis treinos obrigatórios por dia.
 - Registo semanal de intensidade, frequência, impacto e dor, com gráfico de evolução. A avaliação da semana pode ser atualizada.
 - Preserva o armazenamento local da versão Premium anterior (`kegel-nav-v2`) no mesmo endereço e contexto de instalação. Exporta JSON antes de atualizar.
 - O gráfico de efeitos mostra registos pessoais, não diagnóstico nem garantia de melhoria.
+
+## Interface discreta
+Os textos visíveis usam termos neutros: ação, controlo e desempenho. A aplicação não deve ser apresentada como ferramenta de diagnóstico.
