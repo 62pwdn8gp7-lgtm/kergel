@@ -1,0 +1,1 @@
+Ritmo Progressivo 4.1.1 Corrigida - pacote de testes. Corrige gravacao completa/parcial, confirmacao de armazenamento, duplicacoes, rollback em falha e graficos que distinguem sessao completa/parcial. Duração mostrada é programada, não força medida. Sem som nem modo privacidade. Pacote reconstruido a partir de base local 3.4 e nao validado no Safari do iPhone.
